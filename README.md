@@ -18,8 +18,8 @@ A web driver: This bot uses chromedriver. Make sure you have the correct version
 
 ## Getting Started
 ### 1. Clone the repository:
-* git clone https://github.com/your-repo/selenium-reddit-bot.git
-cd selenium-reddit-bot
+* git clone https://github.com/kabeerrajput/selenium-reddit-auto-login-bot.git
+cd selenium-reddit-auto-login-bot
 
 ### 2. Configure your Reddit credentials:
 Open Reddit_Bot.py and enter your Reddit username and password in the __username and __password variables.
